@@ -1,2 +1,1 @@
-# Placeholder for Procfile
-# This file should be copied from the original repository
+worker: python3 main.py

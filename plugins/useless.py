@@ -1,2 +1,20 @@
-# Placeholder for plugins/useless.py
-# This file should be copied from the original repository
+from bot import Bot
+from pyrogram.types import Message
+from pyrogram import filters
+from config import BOT_STATS_TEXT, USER_REPLY_TEXT
+from datetime import datetime
+from helper_func import get_readable_time
+from settings import settings # Import dynamic settings
+
+@Bot.on_message(filters.command('stats') & filters.user(list(settings.admins))) # Use dynamic admins
+async def stats(bot: Bot, message: Message):
+    now = datetime.now()
+    delta = now - bot.uptime
+    time = get_readable_time(delta.seconds)
+    await message.reply(BOT_STATS_TEXT.format(uptime=time))
+
+
+@Bot.on_message(filters.private)
+async def useless(_,message: Message):
+    if USER_REPLY_TEXT:
+        await message.reply(USER_REPLY_TEXT)

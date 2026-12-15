@@ -1,2 +1,14 @@
-# Placeholder for plugins/route.py
-# This file should be copied from the original repository
+#(©)Codexbotz
+#rymme
+
+
+
+
+
+from aiohttp import web
+
+routes = web.RouteTableDef()
+
+@routes.get("/", allow_head=True)
+async def root_route_handler(request):
+    return web.json_response("CodeXBotz")
