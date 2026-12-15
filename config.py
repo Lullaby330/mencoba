@@ -3,7 +3,7 @@ import logging
 from logging.handlers import RotatingFileHandler
 
 # Bot token @Botfather
-TG_BOT_TOKEN = os.environ.get("TG_BOT_TOKEN", "")
+TG_BOT_TOKEN = os.environ.get("TG_BOT_TOKEN", "8603835779:AAFuwmdc6c8e78bnsyxFFbpPBavCFWxo_34")
 
 # Your API ID from my.telegram.org
 APP_ID = int(os.environ.get("APP_ID", "6216349"))
@@ -12,17 +12,17 @@ APP_ID = int(os.environ.get("APP_ID", "6216349"))
 API_HASH = os.environ.get("API_HASH", "5c7418e9f3df6db931caa7354521c55f")
 
 # Your db channel Id
-CHANNEL_ID = int(os.environ.get("CHANNEL_ID", "-100"))
+CHANNEL_ID = int(os.environ.get("CHANNEL_ID", "-1002028434926"))
 
 # OWNER ID
-OWNER_ID = int(os.environ.get("OWNER_ID", "1823080600"))
+OWNER_ID = int(os.environ.get("OWNER_ID", "6181799539"))
 
 # Port
 PORT = os.environ.get("PORT", "3535")
 
 # Database 
-DB_URI = os.environ.get("DATABASE_URL", "mongodb+srv://asubang:asubang@cluster0.gbyc7wo.mongodb.net/?retryWrites=true&w=majority")
-DB_NAME = os.environ.get("DATABASE_NAME", "")
+DB_URI = os.environ.get("DATABASE_URL", "postgres://avnadmin:AVNS_ISASKsPTuH5Qas6wj66@pg-3e2fe3d7-lullaby-ea3b.j.aivencloud.com:17332/defaultdb?sslmode==require")
+DB_NAME = os.environ.get("DATABASE_NAME", "j")
 
 # Determine database type based on URI
 if DB_URI.startswith("postgres://") or DB_URI.startswith("postgresql://"):
